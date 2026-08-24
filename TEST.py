@@ -23,3 +23,5 @@ def password_generate(password_length: int = 8) -> str:
 
 print(password_generate(8))
 print('hello')
+print(2 + 1)
+
